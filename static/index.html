@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+
+    <title>Clasificación de Tumores</title>
+
+
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+
+<body>
+
+
+    <main class="contenedor">
+
+
+        <header>
+            <h1>Clasificación de Tumores</h1>
+            <p>
+                Sistema académico de Machine Learning
+                basado en regresión logística.
+            </p>
+        </header>
+
+
+        <section class="tarjeta">
+
+
+            <h2>Características del tumor</h2>
+
+
+            <p>
+                Ingresa las 30 características para
+                realizar una predicción.
+            </p>
+
+
+            <form id="formulario">
+
+
+                <div id="campos" class="cuadricula">
+                    <p>Cargando características...</p>
+                </div>
+
+
+                <div class="acciones">
+                    <button type="button"
+                            id="ejemplo"
+                            class="boton-secundario">
+                        Cargar ejemplo
+                    </button>
+
+
+                    <button type="submit"
+                            id="analizar"
+                            class="boton-principal">
+                        Analizar tumor
+                    </button>
+                </div>
+
+
+            </form>
+
+
+        </section>
+
+
+        <section id="resultado"
+                 class="tarjeta resultado"
+                 hidden>
+        </section>
+
+
+        <footer>
+            Uso exclusivamente académico.
+            No sustituye un diagnóstico médico.
+        </footer>
+
+
+    </main>
+
+
+    <script src="/static/app.js"></script>
+
+
+</body>
+</html>

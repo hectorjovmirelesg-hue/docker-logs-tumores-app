@@ -1,0 +1,39 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+
+# Control de versiones
+.git/
+.gitignore
+
+
+# Archivos del sistema Mac
+.DS_Store
+
+
+# Configuraciones privadas
+.env
+.env.*
+
+
+# Configuración de VS Code
+.vscode/
+.idea/
+
+
+# Archivos temporales y registros
+*.log
+*.tmp
+
+
+# Evidencias y documentación
+evidencias/
+capturas/

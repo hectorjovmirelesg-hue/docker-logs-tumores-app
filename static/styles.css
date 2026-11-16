@@ -1,0 +1,159 @@
+{
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fa;
+    color: #263238;
+}
+
+
+.contenedor {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+h1 {
+    color: #145a96;
+    margin-bottom: 10px;
+}
+
+
+h2 {
+    color: #145a96;
+}
+
+
+.tarjeta {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+.cuadricula {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 25px;
+}
+
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+
+.campo label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+.campo input {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+}
+
+
+.campo input:focus {
+    outline: 2px solid #90caf9;
+}
+
+
+.acciones {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+
+button {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+.boton-principal {
+    background: #1765b1;
+    color: white;
+}
+
+
+.boton-secundario {
+    background: #e2e8f0;
+    color: #263238;
+}
+
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+.resultado {
+    border-left: 5px solid #1765b1;
+}
+
+
+.resultado h2 {
+    margin-top: 0;
+}
+
+
+.aviso {
+    color: #9a3412;
+    font-weight: bold;
+}
+
+
+.error {
+    color: #b91c1c;
+}
+
+
+[hidden] {
+    display: none !important;
+}
+
+
+footer {
+    text-align: center;
+    font-size: 13px;
+    color: #64748b;
+    padding: 20px;
+}
+
+
+@media (max-width: 650px) {
+    .cuadricula {
+        grid-template-columns: 1fr;
+    }
+
+
+    .acciones {
+        flex-direction: column;
+    }
+}
