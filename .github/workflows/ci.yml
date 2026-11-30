@@ -1,0 +1,48 @@
+name: CI - Clasificacion de Tumores
+
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+
+permissions:
+  contents: read
+
+
+jobs:
+  pruebas:
+    name: Pruebas automatizadas
+    runs-on: ubuntu-latest
+
+
+    steps:
+name: Descargar repositorio
+        uses: actions/checkout@v7
+
+
+name: Configurar Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+
+name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m pip install pytest httpx
+
+
+name: Verificar version del modelo
+        run: |
+          python -c "import sklearn; assert sklearn.__version__ == '1.6.1', sklearn.__version__"
+
+
+name: Ejecutar pruebas automatizadas
+        run: |
+          python -m pytest tests/ -v
