@@ -30,3 +30,8 @@ __pycache__/
 # Cachés
 .mypy_cache/
 .ruff_cache/
+
+.venv311/
+mlruns/
+mlartifacts/
+mlflow.db
