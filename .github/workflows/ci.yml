@@ -3,9 +3,11 @@ name: CI - Clasificacion de Tumores
 
 on:
   push:
-    branches: [main]
+    branches:
+main
   pull_request:
-    branches: [main]
+    branches:
+main
   workflow_dispatch:
 
 
@@ -21,14 +23,14 @@ jobs:
 
     steps:
 name: Descargar repositorio
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
 
-name: Configurar Python 3.11
-        uses: actions/setup-python@v7
+name: Configurar Python
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-          cache: 'pip'
+          python-version: "3.11"
+          cache: pip
 
 
 name: Instalar dependencias
@@ -38,11 +40,11 @@ name: Instalar dependencias
           python -m pip install pytest httpx
 
 
-name: Verificar version del modelo
+name: Verificar Scikit-learn
         run: |
-          python -c "import sklearn; assert sklearn.__version__ == '1.6.1', sklearn.__version__"
+          python -c "import sklearn; assert sklearn.__version__ == '1.6.1'"
 
 
-name: Ejecutar pruebas automatizadas
+name: Ejecutar pruebas
         run: |
           python -m pytest tests/ -v
