@@ -1,0 +1,37 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: tumores-app
+  namespace: tumores
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: tumores-app
+  template:
+    metadata:
+      labels:
+        app: tumores-app
+    spec:
+      containers:
+        - name: tumores-api
+          image: ghcr.io/hectorjovmirelesg-hue/docker-logs-tumores-app:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8000
+          env:
+            - name: MODEL_VERSION
+              value: "v1"
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"

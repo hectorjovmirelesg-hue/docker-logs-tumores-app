@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: tumores-service
+  namespace: tumores
+spec:
+  selector:
+    app: tumores-app
+  ports:
+    - port: 80
+      targetPort: 8000
+  type: ClusterIP
