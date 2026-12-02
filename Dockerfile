@@ -11,6 +11,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 
 COPY main.py .
+COPY monitoring.py .
 COPY modelo_tumores.joblib .
 COPY configuracion_modelo.json .
 COPY static/ ./static/
