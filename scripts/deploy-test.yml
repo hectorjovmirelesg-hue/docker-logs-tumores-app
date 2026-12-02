@@ -1,0 +1,54 @@
+
+name: Despliegue automatizado - Pruebas
+
+on:
+  workflow_run:
+    workflows:
+      - CI - Clasificacion de Tumores
+    types:
+      - completed
+    branches:
+      - main
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  despliegue:
+    name: Desplegar y verificar contenedor
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar imagen publicada
+        run: |
+          docker pull ghcr.io/${GITHUB_REPOSITORY,,}:${{ github.event.workflow_run.head_sha }}
+
+      - name: Iniciar contenedor
+        run: |
+          docker run -d \
+            --name tumores-test \
+            -p 127.0.0.1:8000:8000 \
+            ghcr.io/${GITHUB_REPOSITORY,,}:${{ github.event.workflow_run.head_sha }}
+
+      - name: Verificar API
+        run: |
+          for i in $(seq 1 20); do
+            if curl --fail --silent http://127.0.0.1:8000/health; then
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs tumores-test
+          exit 1
+
+      - name: Mostrar registros
+        if: always()
+        run: |
+          docker logs tumores-test || true
+
+      - name: Detener contenedor
+        if: always()
+        run: |
+          docker rm -f tumores-test || true
