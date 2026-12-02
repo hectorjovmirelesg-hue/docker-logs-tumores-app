@@ -1,0 +1,126 @@
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+{"timestamp": "2026-12-02T04:58:46.852779+00:00", "request_id": "319f9681-02a5-4060-a663-ab157b48adcd", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 4.85, "modelo_version": "v1"}
+INFO:     172.17.0.1:62306 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.576991+00:00", "request_id": "eb9eedb1-4285-4e31-949c-49fed13366da", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 12.45, "modelo_version": "v1"}
+INFO:     172.17.0.1:58106 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.595321+00:00", "request_id": "5cb2b61f-f040-4572-a830-fd95a3d3ca0f", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 1.06, "modelo_version": "v1"}
+INFO:     172.17.0.1:58112 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.613628+00:00", "request_id": "c00fb27f-f168-4928-9096-7a78292a44ab", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 1.36, "modelo_version": "v1"}
+INFO:     172.17.0.1:58122 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.631930+00:00", "request_id": "92ef6449-0516-42e3-a7d6-f4bb738466c9", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.61, "modelo_version": "v1"}
+INFO:     172.17.0.1:58130 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.647587+00:00", "request_id": "c8797078-5548-4a55-b007-c7a775c7ac42", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.86, "modelo_version": "v1"}
+INFO:     172.17.0.1:58146 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.689358+00:00", "request_id": "2f97341e-2ddf-428a-a6e9-a23df7ff45c3", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 1.03, "modelo_version": "v1"}
+INFO:     172.17.0.1:58154 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.704149+00:00", "request_id": "f084f5c9-0e13-41d2-8582-2cfd076a2c04", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.58, "modelo_version": "v1"}
+INFO:     172.17.0.1:58160 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.716501+00:00", "request_id": "92d7dd41-29c6-4d6b-9abc-daf1c81817c6", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.46, "modelo_version": "v1"}
+INFO:     172.17.0.1:58170 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.727972+00:00", "request_id": "30d74cc8-326d-4308-8473-fa1ae9224f82", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.42, "modelo_version": "v1"}
+INFO:     172.17.0.1:58176 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.740163+00:00", "request_id": "2e6d199e-59d8-4f0c-9ead-6e17d23e5458", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.46, "modelo_version": "v1"}
+INFO:     172.17.0.1:58182 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.751914+00:00", "request_id": "616501e7-9523-455b-8309-bd66a59e882d", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.45, "modelo_version": "v1"}
+INFO:     172.17.0.1:58188 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:58198 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.763595+00:00", "request_id": "bc20e684-b0bc-4c51-bb35-35bfbb2b9f0e", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.41, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T04:59:13.775207+00:00", "request_id": "4f35ff5d-f9ba-4c42-81f2-bf2a9dd517f4", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.44, "modelo_version": "v1"}
+INFO:     172.17.0.1:58200 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:58208 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.787247+00:00", "request_id": "9d010d9d-7504-4bae-8567-517c5017cfa2", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.48, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T04:59:13.799401+00:00", "request_id": "1d53e9c8-8b9f-4e9a-a906-7df6ad7a2935", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.43, "modelo_version": "v1"}
+INFO:     172.17.0.1:58210 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.811386+00:00", "request_id": "5ba6f8d8-07a6-4690-8e21-16c7cfa3c4dd", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.45, "modelo_version": "v1"}
+INFO:     172.17.0.1:58216 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.823682+00:00", "request_id": "8478a548-8734-41b0-93fb-9bbc12ee74ea", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.42, "modelo_version": "v1"}
+INFO:     172.17.0.1:58228 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.835955+00:00", "request_id": "fe01b240-b54a-418a-ba9c-b1756eecb907", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.47, "modelo_version": "v1"}
+INFO:     172.17.0.1:58236 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:58244 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T04:59:13.848573+00:00", "request_id": "c6cb76a5-823a-4302-b026-f1938460220a", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.43, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T04:59:13.860746+00:00", "request_id": "55583989-1f66-4f53-9afd-aa86a957a6e7", "metodo": "GET", "endpoint": "/health", "status_http": 200, "duracion_ms": 0.42, "modelo_version": "v1"}
+INFO:     172.17.0.1:58256 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56040 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.689425+00:00", "request_id": "70a5ff78-e365-43e7-a555-f774ae28b038", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 120.02, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:03:17.700439+00:00", "request_id": "4db32588-bf73-4377-8826-41be3d79653d", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 3.07, "modelo_version": "v1"}
+INFO:     172.17.0.1:56052 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.706425+00:00", "request_id": "26d09d71-046c-406e-bbd6-ccffb86f1998", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.56, "modelo_version": "v1"}
+INFO:     172.17.0.1:56064 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.713217+00:00", "request_id": "1788ab49-da24-4714-a3a3-3570904d0aa5", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 3.4, "modelo_version": "v1"}
+INFO:     172.17.0.1:56066 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56076 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.719156+00:00", "request_id": "7b936bcc-44c6-4f76-98d5-11f595c395bf", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.49, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:03:17.725026+00:00", "request_id": "d29648e8-8342-4d4c-9360-756c2a33d7a1", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.62, "modelo_version": "v1"}
+INFO:     172.17.0.1:56082 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.730815+00:00", "request_id": "a6c72a58-5806-4089-a036-07a88c1101bf", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.53, "modelo_version": "v1"}
+INFO:     172.17.0.1:56094 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56110 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.738225+00:00", "request_id": "fa09ee10-7f2c-48a1-90c7-f0a1a1cd2474", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 3.64, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:03:17.743950+00:00", "request_id": "88105798-f6d1-4aa8-8197-c4edec9ede2f", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.32, "modelo_version": "v1"}
+INFO:     172.17.0.1:56124 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56140 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.749466+00:00", "request_id": "bf789954-ae3b-42c5-b2c2-040c4e6b9dc6", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.24, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:03:17.754561+00:00", "request_id": "62ab5f26-e17c-46f6-bb38-7deaae1cd6ab", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.81, "modelo_version": "v1"}
+INFO:     172.17.0.1:56142 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56156 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.759317+00:00", "request_id": "5ce9286e-158b-4eea-8f19-79f0330ec354", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.81, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:03:17.763811+00:00", "request_id": "edd3ae64-9ccb-414f-95e4-151201ee27db", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.91, "modelo_version": "v1"}
+INFO:     172.17.0.1:56164 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56168 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.768343+00:00", "request_id": "2588690f-5d1f-4a32-93ed-be9b48239ffe", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.73, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:03:17.772524+00:00", "request_id": "3aa070c9-8c6e-454f-bd5f-7b51f6100b64", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.58, "modelo_version": "v1"}
+INFO:     172.17.0.1:56174 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56188 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.776751+00:00", "request_id": "5cbe6dd2-f2b8-4728-bc23-d5def25f5d55", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.71, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:03:17.781060+00:00", "request_id": "28133d29-01d9-4ab3-a3fe-ac7d7f2ffd60", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.64, "modelo_version": "v1"}
+INFO:     172.17.0.1:56198 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.785390+00:00", "request_id": "2193ecf1-e95d-4bc8-b2aa-3b15e8b79c33", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.66, "modelo_version": "v1"}
+INFO:     172.17.0.1:56204 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.789627+00:00", "request_id": "0e3fa707-6573-47de-b186-a3c65fd50997", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.69, "modelo_version": "v1"}
+INFO:     172.17.0.1:56206 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56210 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:03:17.794183+00:00", "request_id": "b20867b0-aa7c-4483-a15c-3f0a36a6c70a", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.59, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:07:26.828180+00:00", "request_id": "1b19e2f4-7d16-4827-9b7c-2fba0bda2bb2", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 22.89, "modelo_version": "v1"}
+INFO:     172.17.0.1:59344 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.835853+00:00", "request_id": "e6d554c7-d8d5-4801-8b0f-f226d329aa6c", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.11, "modelo_version": "v1"}
+INFO:     172.17.0.1:59346 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:59360 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.841479+00:00", "request_id": "55786b0c-0d22-4f36-a70c-e95e46500432", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.13, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:07:26.846404+00:00", "request_id": "673e9402-2741-4b68-a8b8-55d4ed4f7c61", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.01, "modelo_version": "v1"}
+INFO:     172.17.0.1:59366 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.851781+00:00", "request_id": "11b40399-d0b1-47ca-9bc5-2f983a2805eb", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 3.09, "modelo_version": "v1"}
+INFO:     172.17.0.1:59380 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:59390 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.859699+00:00", "request_id": "45033513-13a1-462a-a79b-32afe0610b0b", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 4.46, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:07:26.870159+00:00", "request_id": "214db557-e1e0-4c9a-8910-497483079578", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 5.25, "modelo_version": "v1"}
+INFO:     172.17.0.1:59392 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.882217+00:00", "request_id": "39024a9b-1374-40b3-8ff0-b43dc4915c0f", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 4.7, "modelo_version": "v1"}
+INFO:     172.17.0.1:59404 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.892754+00:00", "request_id": "9a806f7d-b40f-4088-86ae-78784873c603", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 4.51, "modelo_version": "v1"}
+INFO:     172.17.0.1:59412 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.900968+00:00", "request_id": "5d04bb06-55d6-47a2-9b73-f56f6623c8c5", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 3.21, "modelo_version": "v1"}
+INFO:     172.17.0.1:59414 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:59424 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.906803+00:00", "request_id": "90a33d3d-1687-439e-9251-7f7e3ff36042", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.16, "modelo_version": "v1"}
+INFO:     172.17.0.1:59438 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.911634+00:00", "request_id": "354e2029-cec0-468c-8511-0e1c8c7698f0", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.06, "modelo_version": "v1"}
+INFO:     172.17.0.1:59442 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.916517+00:00", "request_id": "4f437dfe-a571-4be9-8a02-65d3647962d9", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.23, "modelo_version": "v1"}
+INFO:     172.17.0.1:59446 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.921433+00:00", "request_id": "8bc0386f-d515-4752-ad72-711d7ef61cfe", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.22, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:07:26.926473+00:00", "request_id": "f4ab404d-4717-443b-b036-0e9fa2630f14", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.25, "modelo_version": "v1"}
+INFO:     172.17.0.1:59454 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:59466 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.931818+00:00", "request_id": "ebdb75f6-4c04-4b9d-a584-d9a6b2a96dd7", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.25, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:07:26.937058+00:00", "request_id": "8d525a42-9651-41f6-8c92-29f2d0a41122", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 2.28, "modelo_version": "v1"}
+INFO:     172.17.0.1:59474 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.941040+00:00", "request_id": "5f0cb980-e139-47da-938e-24f9fe8585c1", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.72, "modelo_version": "v1"}
+INFO:     172.17.0.1:59480 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:59488 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-02T05:07:26.944935+00:00", "request_id": "8565f5a3-974f-4538-8ad6-6fcea33d1627", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.77, "modelo_version": "v1"}
+{"timestamp": "2026-12-02T05:07:26.948712+00:00", "request_id": "e0b34c4b-2443-4e55-b50a-9ce3ff2f9e78", "metodo": "POST", "endpoint": "/predict", "status_http": 200, "duracion_ms": 1.71, "modelo_version": "v1"}
+INFO:     172.17.0.1:59492 - "POST /predict HTTP/1.1" 200 OK
