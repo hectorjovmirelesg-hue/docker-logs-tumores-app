@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: tumores-api
-          image: ghcr.io/hectorjovmirelesg-hue/docker-logs-tumores-app:latest
+          image: ghcr.io/hectorjovmirelesg-hue/docker-logs-tumores-app@sha256:d74e8627ef4e0d94a80c5834f233904eecac28b95ecee5766e5e6bad88e5bb96
           imagePullPolicy: Always
           ports:
             - containerPort: 8000
