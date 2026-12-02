@@ -15,6 +15,7 @@ from pydantic import BaseModel, field_validator
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from sklearn.datasets import load_breast_cancer
+from monitoring import activar_monitoreo
 
 
 
@@ -60,6 +61,8 @@ app = FastAPI(
     description="API académica de Machine Learning",
     version="1.0.0"
 )
+
+activar_monitoreo(app)
 
 # Servir archivos del frontend
 app.mount(
