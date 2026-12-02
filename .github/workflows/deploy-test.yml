@@ -35,7 +35,9 @@ jobs:
       - name: Verificar API
         run: |
           for i in $(seq 1 20); do
-            if curl --fail --silent http://127.0.0.1:8000/health; then
+            if curl --fail --silent --show-error \
+              --write-out  "HTTP: %{http_code}\n" \
+              http://127.0.0.1:8000/health; then
               exit 0
             fi
             sleep 2
